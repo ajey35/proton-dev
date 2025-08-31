@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a1",
+    "type": "receive",
+    "timestamp": "2025-08-30T18:01:00Z",
+    "description": "Received airdrop",
+    "amount": 10,
+    "token": "BONK",
+    "usdValue": 0.01,
+    "status": "success"
+  },
+  {
+    "id": "a2",
+    "type": "swap",
+    "timestamp": "2025-08-29T13:20:00Z",
+    "description": "Swap SOL → USDC",
+    "amount": 0.25,
+    "token": "SOL",
+    "usdValue": 38.81,
+    "status": "pending"
+  }
+]

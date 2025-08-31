@@ -1,0 +1,14 @@
+[
+  {
+    "id": "n1",
+    "name": "Proton Genesis #001",
+    "image": "/placeholder.svg?height=200&width=300",
+    "collection": "Proton Genesis"
+  },
+  {
+    "id": "n2",
+    "name": "Proton Genesis #002",
+    "image": "/placeholder.svg?height=200&width=300",
+    "collection": "Proton Genesis"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "user": { "name": "Demo User", "address": "PRTN_ekes_1234" },
+  "balanceUSD": 0,
+  "tokens": [{ "symbol": "SOL", "amount": 0, "usd": 0 }, { "symbol": "USDC", "amount": 0, "usd": 0 }],
+  "nfts": []
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "app1",
+    "name": "Crowdfund Link",
+    "description": "Create and share crowdfund links for your projects.",
+    "url": "#",
+    "icon": "/placeholder.svg?height=24&width=24"
+  },
+  {
+    "id": "app2",
+    "name": "Payout Account (Beta)",
+    "description": "Link your bank for payouts and settlements.",
+    "url": "#",
+    "icon": "/placeholder.svg?height=24&width=24"
+  },
+  {
+    "id": "app3",
+    "name": "API & Docs",
+    "description": "Build with Proton Wallet APIs — quick start guides and SDKs.",
+    "url": "#",
+    "icon": "/placeholder.svg?height=24&width=24"
+  }
+]
